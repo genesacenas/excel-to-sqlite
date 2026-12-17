@@ -9,6 +9,16 @@ Excel -> SQLite database -> Flask web display
 People are familiar with Excel. The unfamiliar part is the script.
 Students should experience conversions in real world.
 
+## Proof photos
+
+Termux road:
+
+![Termux](docs/termux-push.jpg)
+
+Browser display:
+
+![Browser Employees](docs/browser-employees.jpg)
+
 ## 1. Setup environment in Termux
 
 Open Termux. Install Python, Git, SQLite, unzip:
