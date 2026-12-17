@@ -19,13 +19,21 @@ Browser display:
 
 ![Browser Employees](docs/browser-employees.jpg)
 
+Convert code:
+
+![convert.py](docs/convert-py.jpg)
+
+Flask app code:
+
+![app.py](docs/app-py.jpg)
+
 ## 1. Setup environment in Termux
 
 Open Termux. Install Python, Git, SQLite, unzip:
 
 ```bash
 pkg update
-pkg install python git sqlite unzip
+pkg install python git sqlite unzip net-tools
 pip install flask openpyxl
 ```
 
